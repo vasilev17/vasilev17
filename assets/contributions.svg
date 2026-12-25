@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="277" height="195" viewBox="0 0 277 195" role="img" aria-labelledby="name">
+  <title id="name">GitHub contributions</title>
+  <g font-family="Segoe UI,Arial,sans-serif">
+  <rect x=".5" y=".5" rx="10" width="276" height="194" fill="#F4F7FA" stroke="#D6DEE7"/>
+  <text x="17" y="26" text-anchor="start" font-size="18" font-weight="700" fill="#19304A">Contribution Stats</text>
+  <path d="M17 96H260" stroke="#D6DEE7"/>
+  <text x="17" y="114" text-anchor="start" font-size="10" font-weight="700" fill="#516881">PUBLIC ACTIVITY</text>
+  <text x="259" y="114" text-anchor="end" font-size="10" font-weight="700" fill="#516881">2026</text>
+  <text x="17" y="49" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">Year to date</text>
+  <text x="259" y="49" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">111</text>
+  <text x="17" y="68" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">This month</text>
+  <text x="259" y="68" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">59</text>
+  <text x="17" y="87" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">This week</text>
+  <text x="259" y="87" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">28</text>
+  <text x="17" y="132" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">Commits</text>
+  <text x="259" y="132" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">38</text>
+  <text x="17" y="150" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">Pull requests</text>
+  <text x="259" y="150" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">0</text>
+  <text x="17" y="168" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">Issues</text>
+  <text x="259" y="168" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">0</text>
+  <text x="17" y="186" text-anchor="start" font-size="14" font-weight="400" fill="#19304A">Code reviews</text>
+  <text x="259" y="186" text-anchor="end" font-size="14" font-weight="700" fill="#006CBA">0</text>
+  </g>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="110" viewBox="0 0 1030 110" role="img" aria-labelledby="name">
+  <title id="name">GitHub milestones</title>
+  <g font-family="Segoe UI,Arial,sans-serif">
+  <g transform="translate(0,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#7954C9">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#7954C9"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">16</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Languages</text>
+  </g>
+  <g transform="translate(115,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#7954C9">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#7954C9"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">2020</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Joined</text>
+  </g>
+  <g transform="translate(230,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#327AC4">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#327AC4"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">529</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Contributions</text>
+  </g>
+  <g transform="translate(345,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#327AC4">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#327AC4"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">418</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Commits</text>
+  </g>
+  <g transform="translate(460,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#BF830A">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#BF830A"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">28</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Repositories</text>
+  </g>
+  <g transform="translate(575,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#BF830A">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#BF830A"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">1</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Stars</text>
+  </g>
+  <g transform="translate(690,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#BF830A">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#BF830A"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">7</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Followers</text>
+  </g>
+  <g transform="translate(805,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#8996A4">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#8996A4"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">0</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Issues</text>
+  </g>
+  <g transform="translate(920,0)">
+  <rect x=".5" y=".5" width="109" height="109" rx="6" fill="white" stroke="#D6DEE7"/>
+  <g transform="translate(55 10)" fill="#8996A4">
+  <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
+  <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#8996A4"/>
+  <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">0</text>
+  <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Pull requests</text>
+  </g>
+  </g>
+</svg>
