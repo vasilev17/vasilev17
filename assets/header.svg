@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="200" viewBox="0 0 854 200" role="img" aria-labelledby="name">
+  <title id="name">Valentin Vasilev</title>
+  <defs>
+    <linearGradient id="wave">
+      <stop stop-color="#5433FF"/>
+      <stop offset=".5" stop-color="#20BDFF"/>
+      <stop offset="1" stop-color="#A5FECB"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#wave)" opacity=".93">
+    <path d="M0 0V120Q213 160 427 130T854 155V0Z" opacity=".58">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite"
+        values="M0 0V120Q213 160 427 130T854 155V0Z;M0 0V145Q213 160 427 140T854 130V0Z;M0 0V165Q213 135 427 165T854 130V0Z;M0 0V120Q213 160 427 130T854 155V0Z"/>
+    </path>
+    <path d="M0 0V135Q213 180 427 150T854 160V0Z" opacity=".78">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite" begin="-10s"
+        values="M0 0V135Q213 180 427 150T854 160V0Z;M0 0V150Q213 120 427 120T854 140V0Z;M0 0V145Q213 125 427 150T854 165V0Z;M0 0V135Q213 180 427 150T854 160V0Z"/>
+    </path>
+  </g>
+  <text x="427" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="55" font-weight="700">Valentin Vasilev</text>
+</svg>
