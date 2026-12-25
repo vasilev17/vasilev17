@@ -1,23 +1,18 @@
 <div align="center">
 
- ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30&height=200&section=header&text=Valentin%20Vasilev&fontSize=55&fontColor=#FFFFFF) 
+  <img src="./assets/header.svg" alt="Valentin Vasilev" width="100%">
 
-<img 
-    src="https://github-profile-trophy.vercel.app/?username=vasilev17&column=9&margin-w=5&margin-h=5&title=-Reviews" 
-    alt="GitHub Trophies" 
-    height="100"
- />
+  <img src="./assets/trophies.svg" alt="GitHub milestones" width="100%">
 
-<p align="center">
-  <img src="https://github-contribution-stats.vercel.app/api/?username=vasilev17" alt="Contribution Stats" height="210">
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=vasilev17&theme=ocean-gradient&hide_border=true&border_radius=10&card_width=450" alt="GitHub Streak" width="470">
-</p>
+  <p align="center">
+    <img src="./assets/contributions.svg" alt="Contribution stats" width="36%">
+    &nbsp;&nbsp;
+    <img src="./assets/streak.svg" alt="GitHub contribution streak" width="58.5%">
+  </p>
 
-<a href="https://www.linkedin.com/in/valentin-vasilev1/">
- <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Button" width="150px" height="45px" />
-</a>
-
+  <a href="https://www.linkedin.com/in/valentin-vasilev1/">
+    <img src="./assets/linkedin.svg" alt="LinkedIn" width="150">
+  </a>
 
 <!--- ![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=vasilev17&data=followers,repositories,commits&theme=dark_magic_girl) --->
 
