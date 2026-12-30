@@ -25,7 +25,7 @@
   <path d="M-14 0H14V8Q14 24 3 26V32H11V36H-11V32H-3V26Q-14 24 -14 8Z"/>
   <path d="M-13 4H-21Q-21 17 -10 18M13 4H21Q21 17 10 18" fill="none" stroke="currentColor" stroke-width="3" color="#327AC4"/>
   <path fill="white" d="M0 4L2 9L8 10L4 14L5 20L0 17L-5 20L-4 14L-8 10L-2 9Z"/></g>
-  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">574</text>
+  <text x="55" y="73" text-anchor="middle" font-size="23" font-weight="700" fill="#19304A">587</text>
   <text x="55" y="94" text-anchor="middle" font-size="13" font-weight="600" fill="#19304A">Contributions</text>
   </g>
   <g transform="translate(345,0)">
